@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+<h1>⚽ FootStat</h1>
+
+<div class="card">
+<h2>🇫🇷 France 2 - 1 Espagne 🇪🇸</h2>
+
+<p>Possession : 54% - 46%</p>
+<p>Tirs : 15 - 9</p>
+<p>Corners : 6 - 4</p>
+
+<button onclick="alert('France vs Espagne')">
+Voir les statistiques
+</button>
+</div>
+
+<div class="card">
+<h2>🇧🇷 Brésil 3 - 0 Japon 🇯🇵</h2>
+
+<p>Possession : 62% - 38%</p>
+<p>Tirs : 18 - 6</p>
+<p>Corners : 7 - 2</p>
+
+<button onclick="alert('Brésil vs Japon')">
+Voir les statistiques
+</button>
+</div>
+
+<h2>🏆 Pronostic</h2>
+
+<p id="points">🏆 Points : 0</p>
+
+<input id="scoreFrance" type="number" placeholder="Score France">
+<input id="scoreEspagne" type="number" placeholder="Score Espagne">
+
+<br><br>
+
+<button onclick="verifierPronostic()">
+Valider mon pronostic
+</button>
+
+<h2>🏆 Classement des joueurs</h2>
+
+<table id="classement">
+<tr>
+<th>Joueur</th>
+<th>Points</th>
+</tr>
+
+<tr>
+<td>Noam</td>
+<td id="scoreNoam">0</td>
+</tr>
+
+<tr>
+<td>Tim</td>
+<td id="scoreTim">0</td>
+</tr>
+
+<tr>
+<td>Jonathan</td>
+<td id="scoreJonathan">0</td>
+</tr>
+
+</table>
+<h2>🏆 Top buteurs - Coupe du Monde</h2>
+
+<table id="buteurs">
+  <tr>
+    <th>#</th>
+    <th>Joueur</th>
+    <th>Buts</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Kylian Mbappé 🇫🇷</td>
+    <td>8</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Lionel Messi 🇦🇷</td>
+    <td>7</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Julián Álvarez 🇦🇷</td>
+    <td>4</td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Olivier Giroud 🇫🇷</td>
+    <td>4</td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td>Gonçalo Ramos 🇵🇹</td>
+    <td>3</td>
+  </tr>
+</table>
+<h2>🎯 Meilleurs passeurs</h2>
+
+<table id="passeurs">
+  <tr>
+    <th>#</th>
+    <th>Joueur</th>
+    <th>Passes D</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Harry Kane 🏴</td>
+    <td>3</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Antoine Griezmann 🇫🇷</td>
+    <td>3</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Bruno Fernandes 🇵🇹</td>
+    <td>3</td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Lionel Messi 🇦🇷</td>
+    <td>3</td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td>Ivan Perišić 🇭🇷</td>
+    <td>3</td>
+  </tr>
+</table>
+<div id="celebrationText">⚽ BUT ! +3 POINTS ! 🏆</div>
